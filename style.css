@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --background: #000430;
+    --secondaryBackground:#171c48;
+    --text:#fff;
+    --purple:#828dff;
+    --teal:#24feee;
+}
+body{
+    background-color: var(--background);
+    color: var(--text);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 500px;
+    margin: 120px auto 0 auto;
+    
+    
+    
+    
+}
+.stats-container{
+    padding: 30px;
+    border: 2px solid var(--purple);
+    border-radius:20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+    
+}
+.details{
+    width: 100%;
+}
+#progressbar{
+    width: 100%;
+    height: 10px;
+    background-color: var(--secondaryBackground);
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+#progress{
+    width: 50%;
+    height: 10px;
+    background-color: var(--teal);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+#numbers{
+    width: 100px;
+    height: 100px;
+    background-color: var(--purple);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 50%;
+}
+
+form{
+    margin-top: 60px;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+}
+input{
+    flex: 1;
+    padding: 16px;
+    background: var(--secondaryBackground);
+    border: 1px solid var(--purple);
+    border-radius: 10px;
+    color: var(--text);
+    outline: none;
+}
+button{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--purple);
+    border-radius: 50%;
+    color: var(--text);
+    font-size: 30px;
+    font-weight: bold;
+    outline:none;
+
+}
+
+#task-list {
+    width: 100%;
+    padding: 0;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#task-list li {
+    width: 88%;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background-color: var(--secondaryBackground);
+    border: 1px solid var(--purple);
+    border-radius: 10px;
+    color: var(--text);
+    box-sizing: border-box;
+    position: relative;
+}
+
+.delete-btn {
+    position: absolute;
+    right: -62px; /* Move outside the box */
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: var(--purple);
+    border: none;
+    color: var(--text);
+    font-size: 30px;
+    font-weight: bold;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+
